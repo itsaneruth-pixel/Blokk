@@ -1,0 +1,6 @@
+fastapi
+sqlmodel
+uvicorn
+pydantic
+pytest
+httpx
